@@ -1,0 +1,13 @@
+pass 475 p 2 0 5 3 4 6 1 7 9 10 8 multiplicity 4
+pass 1627 p 2 0 5 3 4 6 1 7 9 10 8 multiplicity 4
+pass 762 p 2 4 5 3 0 1 6 7 9 10 8 multiplicity 4
+pass 1402 p 2 4 5 3 0 1 6 7 9 10 8 multiplicity 4
+pass 758 p 3 1 4 0 2 5 6 7 10 9 8 multiplicity 4
+pass 1398 p 3 1 4 0 2 5 6 7 10 9 8 multiplicity 4
+pass 758 p 3 1 4 0 2 6 5 7 10 9 8 multiplicity 4
+pass 1398 p 3 1 4 0 2 6 5 7 10 9 8 multiplicity 4
+pass 737 p 3 4 1 2 0 5 6 7 10 9 8 multiplicity 4
+pass 1377 p 3 4 1 2 0 5 6 7 10 9 8 multiplicity 4
+pass 758 p 3 4 2 6 1 0 5 7 10 9 8 multiplicity 4
+pass 1398 p 3 4 2 6 1 0 5 7 10 9 8 multiplicity 4
+done 2 4 perms 7257600 double_cosets 460080 good_maps 48

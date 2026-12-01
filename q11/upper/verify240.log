@@ -1,0 +1,4 @@
+seed SHA-256 ed87982476428019d19b219abb4aad24e22cad08fb0e42d26839de3625d81cf2
+K(10,1) input size 120 covered vertices 1024
+Q11 code size 240 covered vertices 2048 separated edges 11264
+induced degrees {1: 140, 2: 72, 3: 20, 4: 8} isolated induced edges 0

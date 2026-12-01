@@ -1,0 +1,38 @@
+Checking Q11 local identifying codes, ruling out size 211.
+graphs of order 5 at the size-constrained gap are all pentagons with 0 isolated vertices; 12 labeled graphs
+graphs of order 6 at the size-constrained gap are all pentagons with 1 isolated vertices; 72 labeled graphs
+Running verify-matrices.py
+dimension 11 candidate 1410864 feasible superset 435091
+by4-1.json
+435091 exact profiles per orientation, scale 439560 verified
+by4-4.json
+435091 exact profiles per orientation, scale 154440 verified
+by4-5.json
+435091 exact profiles per orientation, scale 1980 verified
+split-3.json
+435091 exact profiles per orientation, scale 5280 verified
+split-5.json
+435091 exact profiles per orientation, scale 660 verified
+medium.json
+scale 120 feature coefficients [312, 24, 0, 0] minimum slack [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+probe0.json
+scale 120 feature coefficients [288, 24, 0, 72] minimum slack [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+singleton.json
+scale 2040 feature coefficients [1216, 1224, 0, 0] minimum slack [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Running single-gap.py
+feasible scalar tuples before asymmetric charging 57
+asymmetric certificates 3 exact b histograms 15
+remaining after partial-cover parity and Turan recurrence [(18, 73, (3, 3, 3, 3, 5), 78, 38, 14)]
+last anti-neighborhood bound 755 > 726
+Running verify-split.py
+split cases 103 certified using ['split-3.json', 'split-3.jsonr', 'split-5.json', 'medium.json'] minimum margin 23/240
+Running check-anchors.py
+overlap 0 verified 57 anchor orbits
+overlap 1 verified 103 anchor orbits
+overlap 2 verified 113 anchor orbits
+geometric clauses 68284, independently verified RUP additions 305533
+beta2-all.cpp diameter four alpha at most two sets screened 25950 exceptions 0
+side 5 35 0 35
+beta2-gap1-out.cpp diameter four alpha at most two sets screened 25414 exceptions 32
+beta3pair-gap2.cpp pair tetra orbits 80 failed 0 nodes 80
+All required local checks passed. With the published covering and chromatic-gap inputs, M^L(11) >= 212.

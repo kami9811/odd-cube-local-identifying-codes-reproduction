@@ -1,0 +1,48 @@
+half-orbit 0 8640
+half-orbit 1 138240
+half-orbit 2 120960
+half-orbit 3 241920
+stabilizer and puncture coordinate-orbit sizes 0 10752 : 7 2
+stabilizer and puncture coordinate-orbit sizes 1 672 : 8 1
+stabilizer and puncture coordinate-orbit sizes 2 768 : 6 2 1
+stabilizer and puncture coordinate-orbit sizes 3 384 : 4 4 1
+compatibility row 0 (224 distinct unresolved edge clauses) : 57 256 280 448
+compatibility row 1 (224 distinct unresolved edge clauses) : 16 143 112 224
+compatibility row 2 (224 distinct unresolved edge clauses) : 20 128 149 224
+compatibility row 3 (224 distinct unresolved edge clauses) : 16 128 112 245
+classes 44 labelled 261645120
+classes admitting a parity-exchanging automorphism 29
+unordered pair of half types 0 0 3
+unordered pair of half types 0 1 1
+unordered pair of half types 0 2 3
+unordered pair of half types 0 3 2
+unordered pair of half types 1 1 6
+unordered pair of half types 1 2 2
+unordered pair of half types 1 3 3
+unordered pair of half types 2 2 10
+unordered pair of half types 2 3 4
+unordered pair of half types 3 3 10
+shape 0 16 4
+shape 8 8 4
+shape 12 4 7
+shape 14 2 4
+shape 16 0 25
+aut histogram 6 2
+aut histogram 8 3
+aut histogram 12 2
+aut histogram 16 1
+aut histogram 24 2
+aut histogram 32 5
+aut histogram 42 1
+aut histogram 48 2
+aut histogram 64 1
+aut histogram 84 1
+aut histogram 96 7
+aut histogram 128 5
+aut histogram 192 3
+aut histogram 384 1
+aut histogram 768 5
+aut histogram 1344 1
+aut histogram 1536 1
+aut histogram 21504 1
+archive representatives and individual invariants verified 44

@@ -1,0 +1,14 @@
+common fixed coordinates 7 Walsh sums [112, 48, 16, 0, 0, 0, 0, -16]
+common fixed coordinates 8 Walsh sums [160, 64, 32, 0, 0, 0, 0, 0, -32]
+common fixed coordinates 9 Walsh sums [256, 64, 64, 0, 0, 0, 0, 0, 0, -64]
+covered degree 3 intrinsic and direct-neighbor cost 18
+covered degree 4 intrinsic and direct-neighbor cost 20
+covered degree 5 intrinsic and direct-neighbor cost 36
+covered degree 6 intrinsic and direct-neighbor cost 40
+covered degree 7 intrinsic and direct-neighbor cost 54
+covered degree 8 intrinsic and direct-neighbor cost 60
+covered degree 9 intrinsic and direct-neighbor cost 72
+covered degree 10 intrinsic and direct-neighbor cost 80
+covered degree 11 intrinsic and direct-neighbor cost 90
+defect-set and face counts checked. A balanced pair of opposite pentagons remains possible by these arguments.
+All 15 main-proof histograms independently excluded by the face bound: {(17, 93, 0): 8, (18, 94, 0): 7}

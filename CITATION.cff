@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the exact repository revision used."
+title: "Local identifying codes in odd binary cubes: reproduction package"
+type: software
+authors:
+  - family-names: Kawakami
+    given-names: Yuta
+    orcid: "https://orcid.org/0009-0000-0460-968X"
+repository-code: "https://github.com/kami9811/odd-cube-local-identifying-codes-reproduction"

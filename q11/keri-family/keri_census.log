@@ -1,0 +1,38 @@
+affine stabilizer 8 axis blocks [[0], [1], [2], [3], [4], [5], [6], [7, 8, 9, 10]]
+coordinate permutations 39916800 double cosets 2517480 affine maps 392
+full class 0 full stabilizer 16 same parity stabilizer 8 shift 103 p 0 1 2 3 4 5 6 7 8 9 10
+full class 1 full stabilizer 16 same parity stabilizer 8 shift 496 p 0 1 2 3 4 5 6 7 8 9 10
+full class 2 full stabilizer 16 same parity stabilizer 8 shift 496 p 0 1 2 3 4 5 6 7 8 10 9
+full class 3 full stabilizer 16 same parity stabilizer 8 shift 815 p 0 1 2 3 4 5 6 7 9 8 10
+full class 4 full stabilizer 16 same parity stabilizer 8 shift 14 p 0 1 2 3 6 5 4 7 8 10 9
+full class 5 full stabilizer 8 same parity stabilizer 8 shift 22 p 0 2 4 5 1 6 3 7 8 9 10
+full class 6 full stabilizer 8 same parity stabilizer 8 shift 809 p 0 2 6 5 4 3 1 7 9 8 10
+full class 7 full stabilizer 16 same parity stabilizer 8 shift 861 p 0 5 2 6 4 1 3 7 8 9 10
+full class 8 full stabilizer 8 same parity stabilizer 8 shift 684 p 0 5 4 6 2 1 3 7 8 10 9
+full class 9 full stabilizer 16 same parity stabilizer 8 shift 815 p 1 0 2 3 4 5 6 7 8 9 10
+full class 10 full stabilizer 8 same parity stabilizer 8 shift 431 p 1 0 2 3 5 6 4 7 9 10 8
+full class 11 full stabilizer 16 same parity stabilizer 8 shift 388 p 1 0 2 3 6 5 4 7 8 10 9
+full class 12 full stabilizer 16 same parity stabilizer 8 shift 895 p 1 0 2 3 6 5 4 7 9 8 10
+full class 13 full stabilizer 8 same parity stabilizer 8 shift 491 p 1 0 2 4 3 5 6 7 9 10 8
+full class 14 full stabilizer 8 same parity stabilizer 8 shift 749 p 1 0 3 5 2 4 6 7 10 8 9
+full class 15 full stabilizer 8 same parity stabilizer 8 shift 440 p 1 0 4 3 2 5 6 7 9 10 8
+full class 16 full stabilizer 16 same parity stabilizer 8 shift 403 p 1 0 5 6 4 2 3 7 8 10 9
+full class 17 full stabilizer 8 same parity stabilizer 8 shift 767 p 1 3 6 2 0 4 5 7 10 8 9
+full class 18 full stabilizer 8 same parity stabilizer 8 shift 466 p 1 5 4 6 2 0 3 7 10 8 9
+full class 19 full stabilizer 8 same parity stabilizer 8 shift 890 p 1 6 0 3 4 2 5 7 10 8 9
+full class 20 full stabilizer 8 same parity stabilizer 8 shift 762 p 2 4 5 3 0 1 6 7 9 10 8
+full class 21 full stabilizer 16 same parity stabilizer 8 shift 758 p 3 1 4 0 2 5 6 7 10 9 8
+full class 22 full stabilizer 16 same parity stabilizer 8 shift 758 p 3 1 4 0 2 6 5 7 10 9 8
+full class 23 full stabilizer 8 same parity stabilizer 8 shift 737 p 3 4 1 2 0 5 6 7 10 9 8
+full class 24 full stabilizer 8 same parity stabilizer 8 shift 758 p 3 4 2 6 1 0 5 7 10 9 8
+full class 25 full stabilizer 8 same parity stabilizer 8 shift 410 p 4 2 1 6 5 0 3 7 9 8 10
+full class 26 full stabilizer 16 same parity stabilizer 8 shift 714 p 4 3 5 1 0 2 6 7 8 9 10
+full class 27 full stabilizer 8 same parity stabilizer 8 shift 642 p 4 5 2 6 1 0 3 7 8 10 9
+full class 28 full stabilizer 16 same parity stabilizer 8 shift 878 p 4 6 3 2 0 5 1 7 8 9 10
+full class 29 full stabilizer 16 same parity stabilizer 8 shift 88 p 5 1 2 3 4 0 6 7 8 9 10
+full class 30 full stabilizer 16 same parity stabilizer 8 shift 790 p 5 1 4 6 2 0 3 7 9 8 10
+full class 31 full stabilizer 16 same parity stabilizer 8 shift 889 p 5 2 1 3 6 0 4 7 9 8 10
+full class 32 full stabilizer 16 same parity stabilizer 8 shift 681 p 5 4 2 3 1 0 6 7 10 9 8
+full class 33 full stabilizer 16 same parity stabilizer 8 shift 832 p 5 4 3 2 1 0 6 7 8 9 10
+relative marked classes 49 full classes 34 odd halves for a fixed even half 49 labelled family 250358169600 orbit distribution {5109350400: 19, 10218700800: 15}
+all 34 codes inclusion minimal, minimum number of selected words having a private constraint 240

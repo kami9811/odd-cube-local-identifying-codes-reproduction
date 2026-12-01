@@ -1,0 +1,34 @@
+\secname{1. A sharp lower bound}
+In the binary cube $Q_n$, write $N[x]$ for the closed neighborhood. A local identifying code $C$ has $N[x]\cap C\ne\varnothing$ at every vertex, and these sets differ on every edge. Let $d(x)=|N(x)\cap C|$ use the \emph{open} neighborhood. An isolated codeword has $d=0$. Let $s$ count isolated codewords. Write $\ML(n)$ for the least possible $|C|$.
+
+\textbf{Theorem.} For every odd $n\ge3$,
+\[
+ \ML(n)\ge \left\lceil\frac{2^n}{n-1}\right\rceil.
+\]
+The unrounded bound is attained exactly in the dimensions $n=2^m+1$, $m\ge1$.
+For odd $n\ge7$, every such code satisfies the stronger inequality
+\[
+ (n-1)|C|-2^n\ \ge\ \frac{n^2-8n+8}{4(n-1)}s .
+ \tag{1}
+\]
+
+\textbf{Proof.} Call a vertex \emph{marked} if it is adjacent to an isolated codeword. A marked vertex lies outside $C$ and has $d\ge2$, since otherwise its closed signature equals that of the isolate. For each exterior $x$, $\sum_{y\sim x}d(y)$ is even: every codeword at distance two contributes twice. An exterior $x$ with a marked neighbor has at least two marked neighbors. Indeed it is at distance two from that neighbor's isolated witness, and both intermediate vertices are marked.
+
+Let $n\ge7$ be odd. Start each codeword with $n-1$ units and set $a=1/(n-1)$ and $g=(3n-4)/(4(n-1))$. A codeword pays each exterior neighbor $g$ if its degree is zero, $1-a$ if its degree is one, and $1$ if its degree is at least two. In a second round, every exterior vertex of degree at least two pays each adjacent exterior vertex of degree one $a$ if the payer is unmarked, or $a/2$ if it is marked.
+
+An isolated codeword keeps $1+(n^2-8n+8)/(4(n-1))$. A codeword of degree one keeps one unit, and a codeword of degree $r\ge2$ keeps $r-1$. Consider an exterior vertex of degree $r$.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item If $r=1$, the unique code neighbor has positive degree. If that degree is one the shortfall is $a$. Not all $n$ neighbors can have degree one since their sum is even. Some exterior neighbor has degree at least two. It pays $a$, or at least two marked neighbors each pay $a/2$.
+\item A marked vertex of degree $r\ge2$ retains at least $rg-(n-r)a/2$. This is one at $r=2$ and increases with $r$.
+\item An unmarked vertex of degree two with a code neighbor of degree at least two keeps at least $(1-a)+1-(n-2)a=1$. If both code neighbors have degree one, parity again rules out all remaining neighbors having degree one. Its expense is at most $(n-3)a$, leaving $2(1-a)-(n-3)a=1$.
+\item An unmarked vertex of degree $r\ge3$ keeps at least $r(1-a)-(n-r)a=r-na>1$.
+\end{itemize}
+Summing the retained charges gives (1). The coefficient of $s$ is positive here.
+
+
+\textbf{Parity halves.} Write $N=2^{n-1}$ and let $E$ be any set of even vertices covering the odd side by open neighborhoods. With $A$ the adjacency operator between the sides, put $h=A1_E-1\ge0$. Direct summation gives
+\[
+ (n-1)((n-1)|E|-N)=
+ \sum_{x\ {\rm even},\,x\notin E} ((Ah)(x)-1)+\sum_{y\ {\rm odd}}h(y)(h(y)-1).
+\]
+At an even $x\notin E$, $(Ah)(x)=(A^2 1_E)(x)-n$ is nonnegative and odd, so each summand is nonnegative. The identity uses $\sum h=n|E|-N$ and $\sum_{x\in E}Ah(x)=\sum h(h+1)$. 

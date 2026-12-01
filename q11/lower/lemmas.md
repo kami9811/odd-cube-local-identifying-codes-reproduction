@@ -1,0 +1,39 @@
+# Supporting lemmas and inputs
+
+## Local types and charges
+
+Let C dominate the cube and distinguish the closed C-neighborhoods of adjacent vertices. The open degree d(v) counts selected neighbors. When P denotes its isolated selected words let b(v) count isolated selected neighbors. A selected vertex has b=0. An outside d=1 vertex cannot see an isolate: it and that selected neighbor would have the same closed signature. Thus the twelve types are the selected status together with d and b capped at 3 in the list at the top of profiles.cpp.
+
+At a fixed root z the neighbor-type histogram has eleven entries counted across twelve categories. The program tries all weak compositions for either root membership. Its own type follows from the histogram. Adjacent vertices with d(z)=1_C(y) and d(y)=1_C(z) have equal closed signatures; the program excludes such a profile. In a triangle-free cube there is no other common closed-neighborhood point than the endpoints of an edge.
+
+Distance-two vertices correspond to the edges of a complete graph on the eleven coordinate positions. Their selected, isolated, and selected-but-nonisolated subsets are simple graphs. The degrees at coordinate i are d(z+e_i)−1_C(z), b(z+e_i)−1_P(z), and the difference between the two. The caps in neighboring types give lower and upper intervals l_i,u_i for each of these three sequences. Every graph degree sequence satisfies, for T of size k, Σ_{i∈T} l_i ≤ k(k−1)+Σ_{i outside T}min(u_i,k). The worst T consists of the k largest l_i+min(u_i,k); if all intervals are exact the degree sum is even. The three graphicality tests need only be necessary and do not assume joint realizability. All 1,410,864 histogram/membership combinations are tested and 435,091 remain.
+
+The initial surplus at a vertex is 10·1_C−1 and sums to S. Each symmetric certificate provides an integer-scaled skew-symmetric matrix of transfers between neighboring types. Each oriented certificate gives a matrix of even-to-odd transfers, canceled by equal receipts in the reverse direction. The certificate lists the remaining per-vertex linear lower bound. Its signed features, in order, are the parity sign; the parity sign times membership; the two isolate indicators; the two indicators b=1 at even/odd root; and the two multiples max(b−2,0) at even/odd root. In particular, singleton and excess terms at even roots arise from odd isolates. Scaling and all 435,091 checks are integral. The zero-sum transfers and canceling parity sign prove the stated global inequalities. The local verify scripts recalculate the worst slack for every root type; matrices suffice without an optimization solver.
+
+## Partial cover with holes
+
+Let B be b vertices of one parity and H the p vertices of the other parity with no neighbor in B. Put u=number of vertices with an odd number of H-neighbors. Then 100b−10240≥−9p−u.
+
+Let A be the open-neighbor sum. On the other parity put h=A1_B−1, which is −1 exactly on H. Direct double counting gives
+[
+100b-10240=sum_{v\notin B,\ v\text{ on B side}}(Ah(v)-1)+sum_y h(y)(h(y)-1).
+]
+In fact Σh=11b−1024 and Σ_{v∈B}Ah(v)=Σ_y(h+1)h. For v outside B, Ah(v)=A²1_B(v)−11 is odd because distinct same-parity cube vertices have zero or two common neighbors. Writing t=|N(v)∩H| we have Ah≥−t, so Ah−1≥−t−1_[t odd]. The second sum contributes at least 2p. Summation gives the bound, since no member of B touches H. Equality forces h∈{0,1} off H.
+
+## Unique neighbors of a same-parity set
+
+For a same-parity set P of size p in Q_n its number m of unique neighbors satisfies m≥p(n−p). A singleton has exactly n unique neighbors. At size two, the two neighborhoods have zero or two common points. For larger sets use induction in n, separating in a coordinate where both layers are nonempty. Let their same-parity sets in Q_(n−1) have sizes a,b. An added vertical incidence at a projected point of opposite-layer internal degree t changes the unique-neighbor count by f(t), with f(0)=1, f(1)=−1, f(t)=0 for t≥2. If a,b≥2 the loss is at most a+b. The induction bound is then a(n−1−a)+b(n−1−b)−(a+b) ≥ (a+b)(n−a−b), since ab≥a+b. If a=1, b≥2, with t neighbors of its projected singleton in the b-layer, the change is b−2t+f(t)≥−b. The singleton contributes exactly n−1, yielding the desired bound. The symmetric case is identical.
+
+## Parity graphs, stars and the two-anchor check
+
+A set of mutually distance-two cube vertices, translated to include zero, corresponds (apart from zero) to pairwise intersecting two-subsets of coordinates. These either share one coordinate, giving a star, or are the three pairs of a triple, giving the exceptional parity tetrahedron in a three-face. In the tetrahedron, the last two vertices in any order cannot be joined by the ordered graph: each of their two common neighbors sees a different earlier vertex. Thus every clique of the ordered graph lies in a single actual open star.
+
+When β≤2 a geometric independent pair is already maximum. Its private classes are cliques of the ordered graph, hence each lies in one star. If any pair has distance ≥6, no points can be common distance-two neighbors of the pair; these two stars cover everything. A counterexample to a two-star cover therefore has diameter at most four. Normalize a distance-four pair to 0 and A={1,2,3,4}. The shared pool is the six pairs inside A. The private centers are e_h and A+e_k. Coordinate permutations preserving A and interchange of the two anchors give the five types (h,k) in beta2-gap1-out.cpp (indices start at zero). Both private groups may select arbitrary subsets of their respective stars. A nonshared private vertex has exactly one index in A in its two-coordinate difference from its owner, since differences with both outside A violate the diameter-four bound. For all external coordinates other than h,k, membership of the corresponding private ray on the first, second, or both sides classifies it up to a permutation; the loops u,v,w enumerate those three class sizes. All remaining individual rays and six shared points are enumerated as a bit subset. A point set with three mutually nonadjacent points in the distance-two graph has β≥3. The checker tries all remaining triples for universal removability and all two-star covers. From 25,414 diameter-four candidate records of sizes 5 through 13, only 32 labeled records remain, all five-point pentagons with (m,x,u)=(35,0,35).
+
+For the general β≤2 ⇒ρ≤3 assertion used on subsets of the large side, the companion beta2-all.cpp repeats the same geometry up to size 27 at cover threshold three. In fact the displayed geometry already gives fewer than 27 after imposing diameter four, but the explicit range covers the proof. For fewer than five points, a positive ordered-graph gap is impossible: a simple graph on four vertices is perfect. A geometric singleton or clique yields no extra obstruction, since the exceptional tetrahedron has β≥2 and can be covered by two stars.
+
+## Published inputs
+
+The only covering input is K_2(10,1)≥107, a lower bound on the size of any binary length-ten radius-one covering code. Puncturing a parity class in Q11 at a fixed position maps each open ball centered in the opposite parity bijectively onto a closed radius-one ball in Q10. See Bertolo, Östergård and Weakley, [An updated table of binary/ternary mixed covering codes](https://doi.org/10.1002/jcd.20008) and [Kéri's table](https://old.sztaki.hu/~keri/codes/2_tables.pdf), numerical entry and source key i.
+
+The minimum number of vertices of a graph at clique-cover gap at least two is ten; the minimum at gap one is five. These are the s(2), s(1) results in Gyárfás, Sebő and Trotignon, [The chromatic gap and its extremes](https://arxiv.org/abs/1108.3444). For the small six-vertex structure the optional brute-force graph check in run.py replaces use of the Strong Perfect Graph Theorem.

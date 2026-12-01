@@ -1,0 +1,7 @@
+full orbit 26880 stabilizers full/even 24/12 words 0 7 8 15 16 23 40 48 59 61 62 63 79 87 88 89 90 92 97 98 99 100 101 102
+full orbit 2240 stabilizers full/even 288/144 words 0 7 8 15 16 23 40 47 48 55 56 63 89 90 91 92 93 94 97 98 99 100 101 102
+full orbit 40320 stabilizers full/even 16/16 words 1 6 9 14 16 17 55 58 59 60 61 63 78 79 81 86 89 94 96 98 99 100 101 104
+full orbit 20160 stabilizers full/even 32/16 words 2 4 6 9 17 25 47 55 58 60 62 63 70 78 86 89 91 93 96 97 99 101 104 112
+full orbit 80640 stabilizers full/even 8/4 words 2 4 6 9 17 25 38 58 59 60 61 63 78 79 86 87 89 94 96 97 99 101 104 112
+full orbit 20160 stabilizers full/even 32/16 words 1 2 4 6 9 17 47 55 56 58 60 63 78 86 89 91 93 94 96 99 101 103 104 112
+distinct even halves 2240 admissible odd halves 85 parity-preserving classes 7 full classes 6 labelled 190400
