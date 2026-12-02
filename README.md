@@ -25,3 +25,17 @@ A successful full replay ends with `PASS all`. Individual stages are available v
 The author's previous Q8 archive already contains a script with the Q9 counts 44 and 261,645,120 and a stabilizer check. Its tagged tree does not include the two Q9 JSON inputs requested by that script. The present package includes both, independently enumerates the candidates, and compares each accepted orbit with the stored representatives. [Previous tagged verifier](https://github.com/kami9811/q8-local-identifying-codes-reproduction/blob/v1.0.0/q8/prior/verify_nine_orbits.py).
 
 The Q7 proof history and the explicit isometry are documented in [the chronology](prior/chronology.md). The underlying Lean sources stay in the prior project's repository. The two K_10_1.txt inputs reproduce G. Kéri's published length-ten cover. Third-party material retains its original attribution and terms. [Cover source](https://old.sztaki.hu/~keri/codes-hu/lemez/Binary/K_10_1.txt).
+
+## Lean proof of one-sided covers of odd cubes
+
+For either parity in an odd-dimensional binary cube with $n\ge3$, let $E$ consist of vertices of that parity whose open neighbourhoods cover the opposite half. `OddCube.parity_cover_bound` proves $(n-1)|E|\ge 2^{n-1}$, and `OddCube.parity_cover_rounded` gives the integer ceiling. The proof derives the bound by counting one- and two-step walks. The full local-identification bound also uses the treatment of isolates. [Counting argument](general/even-rounding.md).
+
+The [Lean source](lean/ParityCover.lean) includes the statements and their axiom reports. With Elan installed, run these commands from the repository root. The project pins Lean 4.32.2 and the mathlib revision. The cache command downloads the compiled dependencies for the imports in this file.
+
+```sh
+cd lean
+sed -n 's/^import //p' ParityCover.lean | xargs lake exe cache get
+lake build
+lake env lean ParityCover.lean
+lake env leanchecker --verbose ParityCover
+```
